@@ -1,0 +1,6 @@
+##Welcome to the FrankenToneArcade wiki!
+
+This page will be the **Table of Contents** of my Wiki.
+
+Personally, I will use this as my personal blog for this modding only.
+And of course there will be dramas and how tos depends on my mood lol.
